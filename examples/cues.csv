@@ -1,0 +1,4 @@
+cue_id,description,standby_order,go_order
+LX1,House lights fade,1,2
+SFX1,Thunder cue,3,4
+VIDEO1,Projection start,5,6
